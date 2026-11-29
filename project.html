@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Mrinmoy Naskar, a passionate Full Stack Developer skilled in C, C++, HTML, CSS, JavaScript, SQL, and DBMS.">
+    <meta name="keywords" content="Mrinmoy Naskar, Full Stack Developer, Portfolio, Web Developer, SQL, DBMS">
+    <meta name="author" content="Mrinmoy Naskar">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Mrinmoy Naskar | Full StackDeveloper Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=1.1">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <span id="typing-container"></span>
+        </div>
+    </div>
+
+   <!--header-->
+   <header>
+       <h1 class="logo">My Portfolio</h1>
+       <nav>
+           <div class="hamburger" id="hamburger">
+               <span class="bar"></span>
+               <span class="bar"></span>
+               <span class="bar"></span>
+           </div>
+        <ul id="nav-menu">
+            <li><div class="header-card"><a href="#home">Home</a></div></li>
+            <li><div class="header-card"><a href="#about">About</a></div></li>
+            <li><div class="header-card"><a href="#education">Education</a></div></li>
+            <li><div class="header-card"><a href="#skills">Skills</a></div></li>
+            <li><div class="header-card"><a href="#projects">Projects</a></div></li>
+            <li><div class="header-card"><a href="#experience">Experience</a></div></li>
+            <li><div class="header-card"><a href="#contact_me">Contact Me</a></div></li>
+        </ul>
+       </nav>
+   </header>
+   <!--home section-->
+   <section id="home" class="home">
+       <div class="home-content">
+           <h2>Hello! I'm</h2>
+           <h1>Mrinmoy Naskar</h1>
+           <h3>Full Stack Developer</h3>
+           <p>I am a Full Stack developer, i control the databeses of any websites or app and i also make and design any website using HTML, CSS & Java Script.</p>
+           <a href="Mrinmoy_cv.pdf" download class="btn floating-cv">Download CV</a>
+       </div>
+    
+       <div class="home-image">
+           <img src="mrinmoy.jpg.png" alt="Mrinmoy Naskar - Backend Developer Profile Image">
+       </div>
+   </section>
+   <!--about section-->
+   <section id="about" class="about">
+    <h2>About Me</h2>
+
+    <p>
+        Hi! My Name Is Mrinmoy Naskar, I Am a Rookie.
+    </p>
+    <div style="text-align: center; margin-top: 30px;">
+        <button id="readMoreBtn" class="btn" style="border: none; cursor: pointer; font-size: 16px;">Read More</button>
+    </div>
+
+    <!-- About Modal -->
+    <div id="aboutModal" class="about-modal">
+        <div class="about-modal-content">
+            <span class="close-btn" id="closeAboutModal">&times;</span>
+            <img src="mrinmoy.jpg.png" alt="Mrinmoy Naskar - Full Stack Developer">
+            <div class="about-modal-text">
+                <p><b>Mrinmoy Naskar</b></P>
+                <p>Contact no:9123025207</p>
+                <p>Email Id:mrinmoynaskar29@gmail.com</p><br>
+                <p>Hi! I’m a passionate rookie Full Stack Developer who loves building modern and user-friendly websites and web applications. I work on both the front-end and back-end of projects, which helps me understand how complete web systems work from start to finish.</p>
+                <p style="margin-top: 15px; margin-bottom: 5px;"><strong>Skills:</strong></p>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 8px;">• Front-End Development: HTML, CSS, JavaScript, Responsive Design</li>
+                    <li style="margin-bottom: 8px;">• Back-End Development: PHP, MySQL, Basic API Handling</li>
+                    <li style="margin-bottom: 8px;">• Other Skills: Problem Solving, Debugging, Version Control, Basic System Administration.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+   </section>
+
+<!--Education section-->
+   <section id="education" class="education">
+
+    <div class="education-layout">
+        <div class="education-title-card">
+            <h2>Education</h2>
+        </div>
+
+        <div class="timeline">
+            <div class="edu-item">
+                <div class="dot"></div>
+                <div class="edu-content">
+                    <h3>Secondary Education</h3>
+                    <span>2021</span>
+                    <p>Panchasayar Siksha Niketan(H.S)</p><br>
+                    <a href="10thmarksheet.pdf" download class="btn">10th Marksheet</a>
+                </div>
+            </div>
+
+            <div class="edu-item">
+                <div class="dot"></div>
+                <div class="edu-content">
+                    <h3>Higher Secondary</h3>
+                    <span>2023</span>
+                    <p>Jodhpur Park Boys High School</p><br>
+                    <a href="12thmarksheet.pdf" download class="btn">12th Marksheet</a>
+                </div>
+            </div>
+
+            <div class="edu-item">
+                <div class="dot"></div>
+                <div class="edu-content">
+                    <h3>Bachelor of Computer Applications</h3>
+                    <span>2023 - 2027</span>
+                    <p>Swami Vivekananda Institute of Modern Science</p>
+                </div>
+            </div>
+        </div>
+    </div>
+   </section>
+   
+   <!--skill section-->
+   <section id="skills" class="skills">
+
+    <div class="skills-layout">
+        <div class="skills-content">
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                <span>HTML5</span>
+            </div>
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                <span>CSS3</span>
+            </div>
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                <span>JavaScript</span>
+            </div>
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C Programming">
+                <span>C Programming</span>
+            </div>
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                <span>Python</span>
+            </div>
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+                <span>C++</span>
+            </div>
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+                <span>PHP</span>
+            </div>
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL & MySQL">
+                <span>SQL & MY SQL</span>
+            </div>
+            <div class="skill-icon">
+                <img src="DBMS.jpg">
+                <span>DBMS</span>
+            </div>
+            <div class="skill-icon">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" alt="Wordpress">
+                <span>Wordpress</span>
+            </div>
+        </div>
+        <div class="skills-title-card">
+            <h2>Skills</h2>
+        </div>
+    </div>
+   </section>
+
+   <!--projects section-->
+   <section id="projects" class="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+        <div class="project-card">
+            <h3>My Portfolio</h3>
+            <p>My personal portfolio made by only using HTML, CSS & Javascript.</p>
+        </div>
+        <div class="project-card">
+            <h3>MEDBOOK</h3>
+            <p>
+                Medbook is a doctor's appoint booking website. I make this website using HTML 5, CSS 3 & JavaScript, this project is not completed yet i completed
+                the front end section of this project, and currently work on the back end section of this project and i use PHP and MYSQL for backend.
+            </p>
+        </div>
+            <div class="project-card">
+                <h3>CLASSMATE</h3>
+                <p>ME and my friends organize some classes on industry ready training and CLASSMATE is the website of this training
+                    where students get knowledge about our courses, our teachers and about our classes. I am the lead Developer of this project, and 
+                    in this project my friends help by providing me creative ideas. But this project is not completed yet, I used HTML, CSS & JavaScript in the frontend of this project. I currently worked on the front end now. 
+                </p>
+            </div>
+            <div class="project-card">
+                <h3>The Vigil</h3>
+                <p>
+                    The Vigil is a NGO website focused on delivering timely and accurate information. I developed this website using wordpress, ensuring a responsive and user-friendly experience.
+                </p>
+                <a href="https://test18.kesug.com/" target="_blank" rel="noopener noreferrer" class="btn" style="margin-top: 15px;">Visit Website</a>
+            </div>
+    </div>
+   </section>
+   <!--experience section-->
+   <section id="experience" class="experience">
+       <h2>Experience</h2>
+
+       <div class="experience-container">
+           <div class="experience-card">
+               <h3>DCG Datacore India Pvt Limited</h3>
+               <div class="experience-actions">
+                   <a href="https://datacoresystems.com/" class="btn" target="_blank">About Company</a>
+                   <a href="experience_certificate.pdf" download class="btn">Download Certificate</a>
+               </div>
+           </div>
+       </div>
+   </section>
+   <!--contact section-->
+   <section id="contact_me" class="contact_me">
+    <h2>Contact Me</h2>
+    <div class="contact form">
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+        <div style="text-align: center; margin-top: 15px;">
+            <div class="contact button"><button type="submit">Send Message</button></div>
+        </div>
+        </form>
+    </div>
+</section>
+    <!--footer section-->
+    <footer>
+        <div class="footer-connect-container">
+            <button id="connectBtn" class="btn">Connect Me</button>
+            <div id="socialPopup" class="social-popup">
+                <a href="https://wa.me/qr/QNNS5OICJKQ7P1" target="_blank"><img src="Screenshot 2026-05-23 170929.jpg" height="50" width="50" alt="WhatsApp"></a>
+                <a href="https://www.linkedin.com/in/mrinmoy-naskar-55216b385" target="_blank"><img src="Screenshot 2026-05-23 171138.jpg" height="50" width="50" alt="LinkedIn"></a>
+            </div>
+        </div>
+        <p style="text-align: center;">© Mrinmoy Naskar| All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // --- Preloader and Typing Effect Logic ---
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            const typingContainer = document.getElementById('typing-container');
+            const cursorHTML = '<span class="cursor"></span>';
+            // Messages are now structured with HTML to allow for complex coloring
+            const messages = [
+                // Lines 1-3: White text, yellow '$'
+                '<span class="preloader-text-yellow">$</span> <span class="preloader-text-white">who am I</span>',
+                '<span class="preloader-text-white">Mrinmoy Naskar</span>',
+                '<span class="preloader-text-yellow">$</span> <span class="preloader-text-white">loading portfolio...</span>',
+                // Line 4: Yellow text
+                '<span class="preloader-text-yellow">██████████████████ 100%</span>',
+                // Lines 5-6: Green text
+                '<span class="preloader-text-green">Status : ONLINE</span>',
+                '<span class="preloader-text-green">Projects : Loaded</span>',
+                // Rest of the lines: Red text
+                '<span class="preloader-text-red">Skills : Loaded</span>',
+                '<span class="preloader-text-red">Experience : Loaded</span>',
+                '<span class="preloader-text-red">Launching Portfolio...</span>'
+            ];
+
+            let messageIndex = 0;
+            let charIndex = 0;
+            const typingSpeed = 15; // Milliseconds per character
+            const lineDelay = 130; // Milliseconds to wait after a line is typed
+
+            let displayedText = ''; // The text already on screen from previous lines
+
+            function typeMessage() {
+                if (messageIndex >= messages.length) {
+                    // All messages are typed, remove the cursor and stop
+                    typingContainer.innerHTML = displayedText;
+                    return;
+                }
+
+                const currentLine = messages[messageIndex];
+                if (charIndex < currentLine.length) {
+                    const char = currentLine.charAt(charIndex);
+                    let partToAdd = char;
+
+                    // If it's an HTML tag, add the whole tag at once
+                    if (char === '<') {
+                        const tagEndIndex = currentLine.indexOf('>', charIndex);
+                        partToAdd = currentLine.substring(charIndex, tagEndIndex + 1);
+                        charIndex = tagEndIndex; // Jump index past the tag
+                    }
+
+                    typingContainer.innerHTML = displayedText + currentLine.substring(0, charIndex + 1) + cursorHTML;
+                    charIndex++;
+                    setTimeout(typeMessage, typingSpeed);
+                } else {
+                    // Line finished, move to the next one
+                    displayedText += currentLine + '<br>';
+                    messageIndex++;
+                    charIndex = 0;
+                    setTimeout(typeMessage, lineDelay);
+                }
+            }
+
+            // Start the typing animation
+            typeMessage();
+
+            // Hide the preloader after 5 seconds, allowing the animation to complete
+            setTimeout(() => {
+                preloader.style.opacity = '0';
+                preloader.style.visibility = 'hidden';
+            }, 5000); // 5000 milliseconds = 5 seconds
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.edu-item, .skill-icon').forEach(item => {
+            observer.observe(item);
+        });
+
+        // Social Popup Logic
+        const connectBtn = document.getElementById('connectBtn');
+        const socialPopup = document.getElementById('socialPopup');
+
+        connectBtn.addEventListener('click', () => {
+            socialPopup.classList.toggle('active');
+        });
+
+        // About Modal logic
+        const readMoreBtn = document.getElementById('readMoreBtn');
+        const aboutModal = document.getElementById('aboutModal');
+        const closeAboutModal = document.getElementById('closeAboutModal');
+
+        readMoreBtn.addEventListener('click', () => {
+            aboutModal.classList.add('show');
+        });
+
+        closeAboutModal.addEventListener('click', () => {
+            aboutModal.classList.remove('show');
+        });
+
+        window.addEventListener('click', (event) => {
+            if (event.target === aboutModal) {
+                aboutModal.classList.remove('show');
+            }
+        });
+
+        // Hamburger Menu Logic
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        const navLinks = document.querySelectorAll('#nav-menu a');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
